@@ -1,0 +1,170 @@
+{
+  "id": "ev_1591284b6a4158059fa1aa82b7f677d69a5b8a9319b60691c9f09848a4a8a399",
+  "subject": {
+    "kind": "pe",
+    "sha256": "bdf377de523ba68f34e6b707db09bf8a51c0b0ed8e93ed601287f7e7081835a2",
+    "name": "68f72d36-1b30-44e3-a7b3-499f337e91f2_QN精灵.exe"
+  },
+  "operation": "native_strings_browse",
+  "params": {
+    "address": null,
+    "limit": 100,
+    "offset": 0,
+    "section": null
+  },
+  "result": {
+    "strings": [
+      {
+        "address": "0x147fd99",
+        "encoding": "utf8",
+        "file_offset": 9083801,
+        "references": 0,
+        "section": ".rsrc",
+        "text": ".mҧ.m"
+      },
+      {
+        "address": "0x1482d71",
+        "encoding": "utf8",
+        "file_offset": 9096049,
+        "references": 0,
+        "section": ".rsrc",
+        "text": ".mϧ.m"
+      },
+      {
+        "address": "0x148356d",
+        "encoding": "utf8",
+        "file_offset": 9098093,
+        "references": 0,
+        "section": ".rsrc",
+        "text": ".mϧ.m"
+      },
+      {
+        "address": "0x1484d65",
+        "encoding": "utf8",
+        "file_offset": 9104229,
+        "references": 0,
+        "section": ".rsrc",
+        "text": ".m̧.m"
+      },
+      {
+        "address": "0x1487d69",
+        "encoding": "utf8",
+        "file_offset": 9116521,
+        "references": 0,
+        "section": ".rsrc",
+        "text": ".mç.m"
+      },
+      {
+        "address": "0x149987e",
+        "encoding": "utf8",
+        "file_offset": 9188990,
+        "references": 0,
+        "section": ".rsrc",
+        "text": "C婔v\r"
+      },
+      {
+        "address": "0x149afd0",
+        "encoding": "utf8",
+        "file_offset": 9194960,
+        "references": 0,
+        "section": ".rsrc",
+        "text": "4j൦p"
+      },
+      {
+        "address": "0x149b807",
+        "encoding": "utf8",
+        "file_offset": 9197063,
+        "references": 0,
+        "section": ".rsrc",
+        "text": "UĜ+MǞA4ӢB"
+      },
+      {
+        "address": "0x149b9fe",
+        "encoding": "utf8",
+        "file_offset": 9197566,
+        "references": 0,
+        "section": ".rsrc",
+        "text": "6ꑦ1#"
+      },
+      {
+        "address": "0x149c34b",
+        "encoding": "utf8",
+        "file_offset": 9199947,
+        "references": 0,
+        "section": ".rsrc",
+        "text": "vLpл;d"
+      },
+      {
+        "address": "0x149cce6",
+        "encoding": "utf16le",
+        "file_offset": 9202406,
+        "references": 0,
+        "section": ".rsrc",
+        "text": "VS_VERSION_INFO"
+      },
+      {
+        "address": "0x149cd42",
+        "encoding": "utf16le",
+        "file_offset": 9202498,
+        "references": 0,
+        "section": ".rsrc",
+        "text": "StringFileInfo"
+      },
+      {
+        "address": "0x149cd66",
+        "encoding": "utf16le",
+        "file_offset": 9202534,
+        "references": 0,
+        "section": ".rsrc",
+        "text": "080404b0"
+      },
+      {
+        "address": "0x149cd7e",
+        "encoding": "utf16le",
+        "file_offset": 9202558,
+        "references": 0,
+        "section": ".rsrc",
+        "text": "VarFileInfo"
+      },
+      {
+        "address": "0x149cd9e",
+        "encoding": "utf16le",
+        "file_offset": 9202590,
+        "references": 0,
+        "section": ".rsrc",
+        "text": "Translation"
+      },
+      {
+        "address": "0x149cdbc",
+        "encoding": "ascii",
+        "file_offset": 9202620,
+        "references": 0,
+        "section": ".rsrc",
+        "text": "<assembly xmlns=\"urn:schemas-microsoft-com:asm.v1\" manifestVersion=\"1.0\"><dependency><dependentAssembly><assemblyIdentity type=\"win32\" name=\"Microsoft.Windows.Common-Controls\" version=\"6.0.0.0\" processorArchitecture=\"x86\" publicKeyToken=\"6595b64144ccf1df\" language=\"*\"></assemblyIdentity></dependentAssembly></dependency><trustInfo xmlns=\"urn:schemas-microsoft-com:asm.v3\"><security><requestedPrivileges><requestedExecutionLevel level=\"requireAdministrator\" uiAccess=\"false\"></requestedExecutionLevel></requestedPrivileges></security></trustInfo><application xmlns=\"urn:schemas-microsoft-com:asm.v3\"><windowsSettings><ms_windowsSettings:dpiAware xmlns:ms_windowsSettings=\"http://schemas.microsoft.com/SMI/2005/WindowsSettings\" xmlns=\"http://schemas.microsoft.com/SMI/2005/WindowsSettings\">true</ms_windowsSettings:dpiAware></windowsSettings></application></assembly>"
+      }
+    ],
+    "total": 16
+  },
+  "summary": "16 strings (showing 16).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "linux-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "data_sections_only",
+      "message": "strings are read from data sections; text built at run time or stored compressed isn't listed"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 16,
+    "total": 16
+  },
+  "locations": [],
+  "links": []
+}

@@ -1,0 +1,116 @@
+{
+  "id": "ev_c3d6bd560df32c5958e04c572d766e6bcaf51a57b79ea4c9baabb08f3cf21278",
+  "subject": {
+    "kind": "pe",
+    "sha256": "bdf377de523ba68f34e6b707db09bf8a51c0b0ed8e93ed601287f7e7081835a2",
+    "name": "68f72d36-1b30-44e3-a7b3-499f337e91f2_QN精灵.exe"
+  },
+  "operation": "native_sections_list",
+  "params": {},
+  "result": {
+    "sections": [
+      {
+        "end": "0x58b4ac",
+        "entropy": null,
+        "exec": true,
+        "file_offset": null,
+        "file_size": 0,
+        "kind": "code",
+        "name": ".text",
+        "read": true,
+        "segment": null,
+        "size": 1615020,
+        "start": "0x401000",
+        "write": false
+      },
+      {
+        "end": "0x5e00b2",
+        "entropy": null,
+        "exec": false,
+        "file_offset": null,
+        "file_size": 0,
+        "kind": "rodata",
+        "name": ".rdata",
+        "read": true,
+        "segment": null,
+        "size": 344242,
+        "start": "0x58c000",
+        "write": false
+      },
+      {
+        "end": "0x606f7c",
+        "entropy": null,
+        "exec": false,
+        "file_offset": null,
+        "file_size": 0,
+        "kind": "data",
+        "name": ".data",
+        "read": true,
+        "segment": null,
+        "size": 155516,
+        "start": "0x5e1000",
+        "write": true
+      },
+      {
+        "end": "0xbd5ae5",
+        "entropy": null,
+        "exec": true,
+        "file_offset": null,
+        "file_size": 0,
+        "kind": "code",
+        "name": ".vmp0",
+        "read": true,
+        "segment": null,
+        "size": 6089445,
+        "start": "0x607000",
+        "write": false
+      },
+      {
+        "end": "0x14569c0",
+        "entropy": 7.980657577514648,
+        "exec": true,
+        "file_offset": 1024,
+        "file_size": 8915392,
+        "kind": "code",
+        "name": ".vmp1",
+        "read": true,
+        "segment": null,
+        "size": 8915392,
+        "start": "0xbd6000",
+        "write": false
+      },
+      {
+        "end": "0x149d11e",
+        "entropy": 4.0365681648254395,
+        "exec": false,
+        "file_offset": 8916480,
+        "file_size": 287006,
+        "kind": "rodata",
+        "name": ".rsrc",
+        "read": true,
+        "segment": null,
+        "size": 287006,
+        "start": "0x1457000",
+        "write": false
+      }
+    ],
+    "segments": []
+  },
+  "summary": "0 segments and 6 sections.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "linux-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "complete",
+    "examined": 6,
+    "total": 6
+  },
+  "locations": [],
+  "links": []
+}

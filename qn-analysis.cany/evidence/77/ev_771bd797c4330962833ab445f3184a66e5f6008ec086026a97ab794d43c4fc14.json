@@ -1,0 +1,492 @@
+{
+  "id": "ev_771bd797c4330962833ab445f3184a66e5f6008ec086026a97ab794d43c4fc14",
+  "subject": {
+    "kind": "pe",
+    "sha256": "bdf377de523ba68f34e6b707db09bf8a51c0b0ed8e93ed601287f7e7081835a2",
+    "name": "68f72d36-1b30-44e3-a7b3-499f337e91f2_QN精灵.exe"
+  },
+  "operation": "native_library_calls_list",
+  "params": {
+    "contains": null,
+    "kind": null,
+    "limit": 300,
+    "offset": 0,
+    "path": "/workspace/.uploads/68f72d36-1b30-44e3-a7b3-499f337e91f2_QN精灵.exe"
+  },
+  "result": {
+    "bound_modules": [],
+    "format": "pe",
+    "imports": [
+      {
+        "hint": 0,
+        "kind": "normal",
+        "library": "ADVAPI32.dll",
+        "name": "RegEnumValueW",
+        "slot": "0xe22030"
+      },
+      {
+        "hint": 0,
+        "kind": "normal",
+        "library": "COMCTL32.dll",
+        "name": "_TrackMouseEvent",
+        "slot": "0xe22040"
+      },
+      {
+        "hint": 0,
+        "kind": "normal",
+        "library": "COMDLG32.dll",
+        "name": "GetFileTitleW",
+        "slot": "0xe22020"
+      },
+      {
+        "hint": 0,
+        "kind": "normal",
+        "library": "GDI32.dll",
+        "name": "ExtSelectClipRgn",
+        "slot": "0xe22010"
+      },
+      {
+        "hint": 0,
+        "kind": "normal",
+        "library": "IMM32.dll",
+        "name": "ImmReleaseContext",
+        "slot": "0xe22098"
+      },
+      {
+        "hint": 0,
+        "kind": "normal",
+        "library": "KERNEL32.dll",
+        "name": "ExitProcess",
+        "slot": "0xe220dc"
+      },
+      {
+        "hint": 0,
+        "kind": "normal",
+        "library": "KERNEL32.dll",
+        "name": "FreeLibrary",
+        "slot": "0xe220e0"
+      },
+      {
+        "hint": 0,
+        "kind": "normal",
+        "library": "KERNEL32.dll",
+        "name": "GetModuleFileNameW",
+        "slot": "0xe220c8"
+      },
+      {
+        "hint": 0,
+        "kind": "normal",
+        "library": "KERNEL32.dll",
+        "name": "GetModuleHandleA",
+        "slot": "0xe220e8"
+      },
+      {
+        "hint": 0,
+        "kind": "normal",
+        "library": "KERNEL32.dll",
+        "name": "GetProcAddress",
+        "slot": "0xe220ec"
+      },
+      {
+        "hint": 0,
+        "kind": "normal",
+        "library": "KERNEL32.dll",
+        "name": "GetProcessAffinityMask",
+        "slot": "0xe220cc"
+      },
+      {
+        "hint": 0,
+        "kind": "normal",
+        "library": "KERNEL32.dll",
+        "name": "GetVersionExW",
+        "slot": "0xe22000"
+      },
+      {
+        "hint": 0,
+        "kind": "normal",
+        "library": "KERNEL32.dll",
+        "name": "LoadLibraryA",
+        "slot": "0xe220e4"
+      },
+      {
+        "hint": 0,
+        "kind": "normal",
+        "library": "KERNEL32.dll",
+        "name": "LocalAlloc",
+        "slot": "0xe220c0"
+      },
+      {
+        "hint": 0,
+        "kind": "normal",
+        "library": "KERNEL32.dll",
+        "name": "LocalFree",
+        "slot": "0xe220c4"
+      },
+      {
+        "hint": 0,
+        "kind": "normal",
+        "library": "KERNEL32.dll",
+        "name": "SetProcessAffinityMask",
+        "slot": "0xe220d0"
+      },
+      {
+        "hint": 0,
+        "kind": "normal",
+        "library": "KERNEL32.dll",
+        "name": "SetThreadAffinityMask",
+        "slot": "0xe220d4"
+      },
+      {
+        "hint": 0,
+        "kind": "normal",
+        "library": "KERNEL32.dll",
+        "name": "Sleep",
+        "slot": "0xe220d8"
+      },
+      {
+        "hint": 0,
+        "kind": "normal",
+        "library": "KERNEL32.dll",
+        "name": "VirtualQuery",
+        "slot": "0xe220b0"
+      },
+      {
+        "hint": 0,
+        "kind": "normal",
+        "library": "MSIMG32.dll",
+        "name": "TransparentBlt",
+        "slot": "0xe22018"
+      },
+      {
+        "hint": 0,
+        "kind": "normal",
+        "library": "OLEACC.dll",
+        "name": "LresultFromObject",
+        "slot": "0xe22090"
+      },
+      {
+        "kind": "normal",
+        "library": "OLEAUT32.dll",
+        "name": null,
+        "ordinal": 10,
+        "slot": "0xe22058"
+      },
+      {
+        "hint": 0,
+        "kind": "normal",
+        "library": "SHELL32.dll",
+        "name": "SHFileOperationW",
+        "slot": "0xe22038"
+      },
+      {
+        "hint": 0,
+        "kind": "normal",
+        "library": "SHLWAPI.dll",
+        "name": "PathFindExtensionW",
+        "slot": "0xe22048"
+      },
+      {
+        "hint": 0,
+        "kind": "normal",
+        "library": "USER32.dll",
+        "name": "GetProcessWindowStation",
+        "slot": "0xe220f4"
+      },
+      {
+        "hint": 0,
+        "kind": "normal",
+        "library": "USER32.dll",
+        "name": "GetUserObjectInformationW",
+        "slot": "0xe220b8"
+      },
+      {
+        "hint": 0,
+        "kind": "normal",
+        "library": "USER32.dll",
+        "name": "GetUserObjectInformationW",
+        "slot": "0xe220f8"
+      },
+      {
+        "hint": 0,
+        "kind": "normal",
+        "library": "USER32.dll",
+        "name": "LockWindowUpdate",
+        "slot": "0xe22008"
+      },
+      {
+        "hint": 0,
+        "kind": "normal",
+        "library": "UxTheme.dll",
+        "name": "CloseThemeData",
+        "slot": "0xe22080"
+      },
+      {
+        "hint": 0,
+        "kind": "normal",
+        "library": "WININET.dll",
+        "name": "InternetGetCookieExW",
+        "slot": "0xe22078"
+      },
+      {
+        "hint": 0,
+        "kind": "normal",
+        "library": "WINMM.dll",
+        "name": "mciSendStringW",
+        "slot": "0xe220a0"
+      },
+      {
+        "hint": 0,
+        "kind": "normal",
+        "library": "WINSPOOL.DRV",
+        "name": "ClosePrinter",
+        "slot": "0xe22028"
+      },
+      {
+        "kind": "normal",
+        "library": "WS2_32.dll",
+        "name": null,
+        "ordinal": 111,
+        "slot": "0xe22088"
+      },
+      {
+        "hint": 0,
+        "kind": "normal",
+        "library": "WTSAPI32.dll",
+        "name": "WTSSendMessageW",
+        "slot": "0xe220a8"
+      },
+      {
+        "hint": 0,
+        "kind": "normal",
+        "library": "gdiplus.dll",
+        "name": "GdipSetInterpolationMode",
+        "slot": "0xe22070"
+      },
+      {
+        "hint": 0,
+        "kind": "normal",
+        "library": "ole32.dll",
+        "name": "CoFreeUnusedLibraries",
+        "slot": "0xe22050"
+      },
+      {
+        "hint": 0,
+        "kind": "normal",
+        "library": "oledlg.dll",
+        "name": "OleUIBusyW",
+        "slot": "0xe22060"
+      },
+      {
+        "hint": 0,
+        "kind": "normal",
+        "library": "urlmon.dll",
+        "name": "UrlMkSetSessionOption",
+        "slot": "0xe22068"
+      }
+    ],
+    "libraries": [
+      {
+        "by_ordinal_only": 0,
+        "imports": 1,
+        "kinds": [
+          "normal"
+        ],
+        "name": "ADVAPI32.dll"
+      },
+      {
+        "by_ordinal_only": 0,
+        "imports": 1,
+        "kinds": [
+          "normal"
+        ],
+        "name": "COMCTL32.dll"
+      },
+      {
+        "by_ordinal_only": 0,
+        "imports": 1,
+        "kinds": [
+          "normal"
+        ],
+        "name": "COMDLG32.dll"
+      },
+      {
+        "by_ordinal_only": 0,
+        "imports": 1,
+        "kinds": [
+          "normal"
+        ],
+        "name": "GDI32.dll"
+      },
+      {
+        "by_ordinal_only": 0,
+        "imports": 1,
+        "kinds": [
+          "normal"
+        ],
+        "name": "IMM32.dll"
+      },
+      {
+        "by_ordinal_only": 0,
+        "imports": 14,
+        "kinds": [
+          "normal"
+        ],
+        "name": "KERNEL32.dll"
+      },
+      {
+        "by_ordinal_only": 0,
+        "imports": 1,
+        "kinds": [
+          "normal"
+        ],
+        "name": "MSIMG32.dll"
+      },
+      {
+        "by_ordinal_only": 0,
+        "imports": 1,
+        "kinds": [
+          "normal"
+        ],
+        "name": "OLEACC.dll"
+      },
+      {
+        "by_ordinal_only": 1,
+        "imports": 1,
+        "kinds": [
+          "normal"
+        ],
+        "name": "OLEAUT32.dll"
+      },
+      {
+        "by_ordinal_only": 0,
+        "imports": 1,
+        "kinds": [
+          "normal"
+        ],
+        "name": "SHELL32.dll"
+      },
+      {
+        "by_ordinal_only": 0,
+        "imports": 1,
+        "kinds": [
+          "normal"
+        ],
+        "name": "SHLWAPI.dll"
+      },
+      {
+        "by_ordinal_only": 0,
+        "imports": 4,
+        "kinds": [
+          "normal"
+        ],
+        "name": "USER32.dll"
+      },
+      {
+        "by_ordinal_only": 0,
+        "imports": 1,
+        "kinds": [
+          "normal"
+        ],
+        "name": "UxTheme.dll"
+      },
+      {
+        "by_ordinal_only": 0,
+        "imports": 1,
+        "kinds": [
+          "normal"
+        ],
+        "name": "WININET.dll"
+      },
+      {
+        "by_ordinal_only": 0,
+        "imports": 1,
+        "kinds": [
+          "normal"
+        ],
+        "name": "WINMM.dll"
+      },
+      {
+        "by_ordinal_only": 0,
+        "imports": 1,
+        "kinds": [
+          "normal"
+        ],
+        "name": "WINSPOOL.DRV"
+      },
+      {
+        "by_ordinal_only": 1,
+        "imports": 1,
+        "kinds": [
+          "normal"
+        ],
+        "name": "WS2_32.dll"
+      },
+      {
+        "by_ordinal_only": 0,
+        "imports": 1,
+        "kinds": [
+          "normal"
+        ],
+        "name": "WTSAPI32.dll"
+      },
+      {
+        "by_ordinal_only": 0,
+        "imports": 1,
+        "kinds": [
+          "normal"
+        ],
+        "name": "gdiplus.dll"
+      },
+      {
+        "by_ordinal_only": 0,
+        "imports": 1,
+        "kinds": [
+          "normal"
+        ],
+        "name": "ole32.dll"
+      },
+      {
+        "by_ordinal_only": 0,
+        "imports": 1,
+        "kinds": [
+          "normal"
+        ],
+        "name": "oledlg.dll"
+      },
+      {
+        "by_ordinal_only": 0,
+        "imports": 1,
+        "kinds": [
+          "normal"
+        ],
+        "name": "urlmon.dll"
+      }
+    ],
+    "matching": 38,
+    "path": "/workspace/.uploads/68f72d36-1b30-44e3-a7b3-499f337e91f2_QN精灵.exe",
+    "total": 38
+  },
+  "summary": "38 imported function(s) from 22 libraries.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "linux-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "complete",
+    "examined": 38,
+    "total": 38
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "/workspace/.uploads/68f72d36-1b30-44e3-a7b3-499f337e91f2_QN精灵.exe"
+    }
+  ],
+  "links": [],
+  "carries_target_content": true
+}

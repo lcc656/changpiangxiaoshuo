@@ -1,0 +1,1284 @@
+{
+  "id": "ev_45844952aa38e00b70cb4a2badc2fa7a78bbe6824fe5c085246e7f369eb0ff13",
+  "subject": {
+    "kind": "pe",
+    "sha256": "bdf377de523ba68f34e6b707db09bf8a51c0b0ed8e93ed601287f7e7081835a2",
+    "name": "68f72d36-1b30-44e3-a7b3-499f337e91f2_QN精灵.exe"
+  },
+  "operation": "native_function_study",
+  "params": {
+    "function": "0xcb54b0"
+  },
+  "result": {
+    "assembly": [
+      {
+        "address": "0xcb54b0",
+        "text": "push eax"
+      },
+      {
+        "address": "0xcb54b1",
+        "text": "cmovb eax, edx"
+      },
+      {
+        "address": "0xcb54b4",
+        "text": "cbw"
+      },
+      {
+        "address": "0xcb54b6",
+        "text": "push edi"
+      },
+      {
+        "address": "0xcb54b7",
+        "text": "not ax"
+      },
+      {
+        "address": "0xcb54ba",
+        "text": "push ebx"
+      },
+      {
+        "address": "0xcb54bb",
+        "text": "push esi"
+      },
+      {
+        "address": "0xcb54bc",
+        "text": "mov al, 0x91"
+      },
+      {
+        "address": "0xcb54be",
+        "text": "push ecx"
+      },
+      {
+        "address": "0xcb54bf",
+        "text": "movzx ebx, ax"
+      },
+      {
+        "address": "0xcb54c2",
+        "text": "not bl"
+      },
+      {
+        "address": "0xcb54c4",
+        "text": "pushfd"
+      },
+      {
+        "address": "0xcb54c5",
+        "text": "cmovnp si, sp"
+      },
+      {
+        "address": "0xcb54c9",
+        "text": "shld ax, dx, 0x18"
+      },
+      {
+        "address": "0xcb54ce",
+        "text": "push ebp"
+      },
+      {
+        "address": "0xcb54cf",
+        "text": "push edx"
+      },
+      {
+        "address": "0xcb54d0",
+        "text": "movsx bx, bh"
+      },
+      {
+        "address": "0xcb54d4",
+        "text": "mov eax, 0"
+      },
+      {
+        "address": "0xcb54d9",
+        "text": "push eax"
+      },
+      {
+        "address": "0xcb54da",
+        "text": "btc edi, 0xc9"
+      },
+      {
+        "address": "0xcb54de",
+        "text": "mov bp, 0x3149"
+      },
+      {
+        "address": "0xcb54e2",
+        "text": "mov ebp, [esp+0x28]"
+      },
+      {
+        "address": "0xcb54e6",
+        "text": "xadd ch, cl"
+      },
+      {
+        "address": "0xcb54e9",
+        "text": "bts bx, di"
+      },
+      {
+        "address": "0xcb54ed",
+        "text": "add bh, dh"
+      },
+      {
+        "address": "0xcb54ef",
+        "text": "not ebp"
+      },
+      {
+        "address": "0xcb54f1",
+        "text": "shl ebx, 0x34"
+      },
+      {
+        "address": "0xcb54f4",
+        "text": "test si, 0x274"
+      },
+      {
+        "address": "0xcb54f9",
+        "text": "lea ebp, [ebp-0x74dd4e6b]"
+      },
+      {
+        "address": "0xcb54ff",
+        "text": "or di, 0x32b1"
+      },
+      {
+        "address": "0xcb5504",
+        "text": "bsr bx, cx"
+      },
+      {
+        "address": "0xcb5508",
+        "text": "neg ebp"
+      },
+      {
+        "address": "0xcb550a",
+        "text": "not si"
+      },
+      {
+        "address": "0xcb550d",
+        "text": "ror ebp, 2"
+      },
+      {
+        "address": "0xcb5510",
+        "text": "shr dx, 0xd8"
+      },
+      {
+        "address": "0xcb5514",
+        "text": "adc di, 0x133f"
+      },
+      {
+        "address": "0xcb5519",
+        "text": "shld ebx, ebp, 0x4b"
+      },
+      {
+        "address": "0xcb551d",
+        "text": "neg ebp"
+      },
+      {
+        "address": "0xcb551f",
+        "text": "sub di, ax"
+      },
+      {
+        "address": "0xcb5522",
+        "text": "shr ch, cl"
+      },
+      {
+        "address": "0xcb5524",
+        "text": "lea ebp, [ebp+eax]"
+      },
+      {
+        "address": "0xcb5528",
+        "text": "mov esi, esp"
+      },
+      {
+        "address": "0xcb552a",
+        "text": "sub esp, 0xc0"
+      },
+      {
+        "address": "0xcb5530",
+        "text": "bt dx, si"
+      },
+      {
+        "address": "0xcb5534",
+        "text": "sar cx, 0x8f"
+      },
+      {
+        "address": "0xcb5538",
+        "text": "sub edx, ebx"
+      },
+      {
+        "address": "0xcb553a",
+        "text": "mov ebx, ebp"
+      },
+      {
+        "address": "0xcb553c",
+        "text": "mov edx, 0"
+      },
+      {
+        "address": "0xcb5541",
+        "text": "sub ebx, edx"
+      },
+      {
+        "address": "0xcb5543",
+        "text": "adc cl, cl"
+      },
+      {
+        "address": "0xcb5545",
+        "text": "setge ch"
+      },
+      {
+        "address": "0xcb5548",
+        "text": "shl di, 0x2c"
+      },
+      {
+        "address": "0xcb554c",
+        "text": "lea edi, [0xcb554c]"
+      },
+      {
+        "address": "0xcb5552",
+        "text": "mov ecx, edx"
+      },
+      {
+        "address": "0xcb5554",
+        "text": "sub ebp, 4"
+      },
+      {
+        "address": "0xcb555a",
+        "text": "sbb cl, 0xca"
+      },
+      {
+        "address": "0xcb555d",
+        "text": "rcl ch, cl"
+      },
+      {
+        "address": "0xcb555f",
+        "text": "shr ch, cl"
+      },
+      {
+        "address": "0xcb5561",
+        "text": "mov ecx, [ebp]"
+      },
+      {
+        "address": "0xcb5565",
+        "text": "xor ecx, ebx"
+      },
+      {
+        "address": "0xcb5567",
+        "text": "xor ecx, 0x3bd75755"
+      },
+      {
+        "address": "0xcb556d",
+        "text": "dec ecx"
+      },
+      {
+        "address": "0xcb556e",
+        "text": "not ecx"
+      },
+      {
+        "address": "0xcb5570",
+        "text": "cmp ebx, eax"
+      },
+      {
+        "address": "0xcb5572",
+        "text": "jmp 0xe937a8"
+      },
+      {
+        "address": "0xe6d995",
+        "text": "push edi"
+      },
+      {
+        "address": "0xe6d996",
+        "text": "ret"
+      },
+      {
+        "address": "0xe937a8",
+        "text": "lea ecx, [ecx+0xfb10d7c]"
+      },
+      {
+        "address": "0xe937ae",
+        "text": "xor ebx, ecx"
+      },
+      {
+        "address": "0xe937b0",
+        "text": "add edi, ecx"
+      },
+      {
+        "address": "0xe937b2",
+        "text": "jmp 0xe6d995"
+      }
+    ],
+    "basic_blocks": [
+      {
+        "end": "0xcb5577",
+        "insns": 65,
+        "start": "0xcb54b0",
+        "succs": [
+          "0xe937a8"
+        ],
+        "term": "jump"
+      },
+      {
+        "end": "0xe6d997",
+        "insns": 2,
+        "start": "0xe6d995",
+        "succs": [],
+        "term": "return"
+      },
+      {
+        "end": "0xe937b7",
+        "insns": 4,
+        "start": "0xe937a8",
+        "succs": [
+          "0xe6d995"
+        ],
+        "term": "jump"
+      }
+    ],
+    "callees": [],
+    "callers": [
+      {
+        "caller": "0xc31bfe",
+        "name": "entry",
+        "site": "0xc31c03"
+      }
+    ],
+    "comments": [],
+    "flow_edges": [
+      {
+        "from": 1,
+        "register": "rax",
+        "to": 2
+      },
+      {
+        "from": 2,
+        "register": "rax",
+        "to": 4
+      },
+      {
+        "from": 7,
+        "register": "rax",
+        "to": 9
+      },
+      {
+        "from": 9,
+        "register": "rbx",
+        "to": 10
+      },
+      {
+        "from": 7,
+        "register": "rax",
+        "to": 13
+      },
+      {
+        "from": 10,
+        "register": "rbx",
+        "to": 16
+      },
+      {
+        "from": 17,
+        "register": "rax",
+        "to": 18
+      },
+      {
+        "from": 16,
+        "register": "rbx",
+        "to": 23
+      },
+      {
+        "from": 19,
+        "register": "rdi",
+        "to": 23
+      },
+      {
+        "from": 23,
+        "register": "rbx",
+        "to": 24
+      },
+      {
+        "from": 24,
+        "register": "rbx",
+        "to": 26
+      },
+      {
+        "from": 12,
+        "register": "rsi",
+        "to": 27
+      },
+      {
+        "from": 19,
+        "register": "rdi",
+        "to": 29
+      },
+      {
+        "from": 22,
+        "register": "rcx",
+        "to": 30
+      },
+      {
+        "from": 12,
+        "register": "rsi",
+        "to": 32
+      },
+      {
+        "from": 29,
+        "register": "rdi",
+        "to": 35
+      },
+      {
+        "from": 30,
+        "register": "rbx",
+        "to": 36
+      },
+      {
+        "from": 35,
+        "register": "rdi",
+        "to": 38
+      },
+      {
+        "from": 17,
+        "register": "rax",
+        "to": 38
+      },
+      {
+        "from": 22,
+        "register": "rcx",
+        "to": 39
+      },
+      {
+        "from": 17,
+        "register": "rax",
+        "to": 40
+      },
+      {
+        "from": 34,
+        "register": "rdx",
+        "to": 43
+      },
+      {
+        "from": 41,
+        "register": "rsi",
+        "to": 43
+      },
+      {
+        "from": 39,
+        "register": "rcx",
+        "to": 44
+      },
+      {
+        "from": 34,
+        "register": "rdx",
+        "to": 45
+      },
+      {
+        "from": 36,
+        "register": "rbx",
+        "to": 45
+      },
+      {
+        "from": 46,
+        "register": "rbx",
+        "to": 48
+      },
+      {
+        "from": 47,
+        "register": "rdx",
+        "to": 48
+      },
+      {
+        "from": 44,
+        "register": "rcx",
+        "to": 49
+      },
+      {
+        "from": 38,
+        "register": "rdi",
+        "to": 51
+      },
+      {
+        "from": 47,
+        "register": "rdx",
+        "to": 53
+      },
+      {
+        "from": 53,
+        "register": "rcx",
+        "to": 55
+      },
+      {
+        "from": 55,
+        "register": "rcx",
+        "to": 56
+      },
+      {
+        "from": 56,
+        "register": "rcx",
+        "to": 57
+      },
+      {
+        "from": 58,
+        "register": "rcx",
+        "to": 59
+      },
+      {
+        "from": 48,
+        "register": "rbx",
+        "to": 59
+      },
+      {
+        "from": 59,
+        "register": "rcx",
+        "to": 60
+      },
+      {
+        "from": 60,
+        "register": "rcx",
+        "to": 61
+      },
+      {
+        "from": 61,
+        "register": "rcx",
+        "to": 62
+      },
+      {
+        "from": 48,
+        "register": "rbx",
+        "to": 63
+      },
+      {
+        "from": 17,
+        "register": "rax",
+        "to": 63
+      },
+      {
+        "from": 69,
+        "register": "rdi",
+        "to": 65
+      },
+      {
+        "from": 17,
+        "register": "rax",
+        "to": 66
+      },
+      {
+        "from": 62,
+        "register": "rcx",
+        "to": 67
+      },
+      {
+        "from": 48,
+        "register": "rbx",
+        "to": 68
+      },
+      {
+        "from": 67,
+        "register": "rcx",
+        "to": 68
+      },
+      {
+        "from": 52,
+        "register": "rdi",
+        "to": 69
+      },
+      {
+        "from": 67,
+        "register": "rcx",
+        "to": 69
+      }
+    ],
+    "flow_effects": [],
+    "flow_nodes": [
+      {
+        "addr": "0xcb54b0",
+        "defines": [],
+        "id": 0,
+        "kind": "instruction",
+        "text": "push eax"
+      },
+      {
+        "addr": "0xcb54b1",
+        "defines": [
+          "rax"
+        ],
+        "id": 1,
+        "kind": "instruction",
+        "text": "cmovb eax, edx"
+      },
+      {
+        "addr": "0xcb54b4",
+        "defines": [
+          "rax"
+        ],
+        "id": 2,
+        "kind": "instruction",
+        "text": "cbw"
+      },
+      {
+        "addr": "0xcb54b6",
+        "defines": [],
+        "id": 3,
+        "kind": "instruction",
+        "text": "push edi"
+      },
+      {
+        "addr": "0xcb54b7",
+        "defines": [
+          "rax"
+        ],
+        "id": 4,
+        "kind": "instruction",
+        "text": "not ax"
+      },
+      {
+        "addr": "0xcb54ba",
+        "defines": [],
+        "id": 5,
+        "kind": "instruction",
+        "text": "push ebx"
+      },
+      {
+        "addr": "0xcb54bb",
+        "defines": [],
+        "id": 6,
+        "kind": "instruction",
+        "text": "push esi"
+      },
+      {
+        "addr": "0xcb54bc",
+        "defines": [
+          "rax"
+        ],
+        "id": 7,
+        "kind": "instruction",
+        "text": "mov al, 0x91"
+      },
+      {
+        "addr": "0xcb54be",
+        "defines": [],
+        "id": 8,
+        "kind": "instruction",
+        "text": "push ecx"
+      },
+      {
+        "addr": "0xcb54bf",
+        "defines": [
+          "rbx"
+        ],
+        "id": 9,
+        "kind": "instruction",
+        "text": "movzx ebx, ax"
+      },
+      {
+        "addr": "0xcb54c2",
+        "defines": [
+          "rbx"
+        ],
+        "id": 10,
+        "kind": "instruction",
+        "text": "not bl"
+      },
+      {
+        "addr": "0xcb54c4",
+        "defines": [],
+        "id": 11,
+        "kind": "instruction",
+        "text": "pushfd"
+      },
+      {
+        "addr": "0xcb54c5",
+        "defines": [
+          "rsi"
+        ],
+        "id": 12,
+        "kind": "instruction",
+        "text": "cmovnp si, sp"
+      },
+      {
+        "addr": "0xcb54c9",
+        "defines": [
+          "rax"
+        ],
+        "id": 13,
+        "kind": "instruction",
+        "text": "shld ax, dx, 0x18"
+      },
+      {
+        "addr": "0xcb54ce",
+        "defines": [],
+        "id": 14,
+        "kind": "instruction",
+        "text": "push ebp"
+      },
+      {
+        "addr": "0xcb54cf",
+        "defines": [],
+        "id": 15,
+        "kind": "instruction",
+        "text": "push edx"
+      },
+      {
+        "addr": "0xcb54d0",
+        "defines": [
+          "rbx"
+        ],
+        "id": 16,
+        "kind": "instruction",
+        "text": "movsx bx, bh"
+      },
+      {
+        "addr": "0xcb54d4",
+        "defines": [
+          "rax"
+        ],
+        "id": 17,
+        "kind": "instruction",
+        "text": "mov eax, 0"
+      },
+      {
+        "addr": "0xcb54d9",
+        "defines": [],
+        "id": 18,
+        "kind": "instruction",
+        "text": "push eax"
+      },
+      {
+        "addr": "0xcb54da",
+        "defines": [
+          "rdi"
+        ],
+        "id": 19,
+        "kind": "instruction",
+        "text": "btc edi, 0xc9"
+      },
+      {
+        "addr": "0xcb54de",
+        "defines": [],
+        "id": 20,
+        "kind": "instruction",
+        "text": "mov bp, 0x3149"
+      },
+      {
+        "addr": "0xcb54e2",
+        "defines": [],
+        "id": 21,
+        "kind": "instruction",
+        "text": "mov ebp, [esp+0x28]"
+      },
+      {
+        "addr": "0xcb54e6",
+        "defines": [
+          "rcx"
+        ],
+        "id": 22,
+        "kind": "instruction",
+        "text": "xadd ch, cl"
+      },
+      {
+        "addr": "0xcb54e9",
+        "defines": [
+          "rbx"
+        ],
+        "id": 23,
+        "kind": "instruction",
+        "text": "bts bx, di"
+      },
+      {
+        "addr": "0xcb54ed",
+        "defines": [
+          "rbx"
+        ],
+        "id": 24,
+        "kind": "instruction",
+        "text": "add bh, dh"
+      },
+      {
+        "addr": "0xcb54ef",
+        "defines": [],
+        "id": 25,
+        "kind": "instruction",
+        "text": "not ebp"
+      },
+      {
+        "addr": "0xcb54f1",
+        "defines": [
+          "rbx"
+        ],
+        "id": 26,
+        "kind": "instruction",
+        "text": "shl ebx, 0x34"
+      },
+      {
+        "addr": "0xcb54f4",
+        "defines": [],
+        "id": 27,
+        "kind": "instruction",
+        "text": "test si, 0x274"
+      },
+      {
+        "addr": "0xcb54f9",
+        "defines": [],
+        "id": 28,
+        "kind": "instruction",
+        "text": "lea ebp, [ebp-0x74dd4e6b]"
+      },
+      {
+        "addr": "0xcb54ff",
+        "defines": [
+          "rdi"
+        ],
+        "id": 29,
+        "kind": "instruction",
+        "text": "or di, 0x32b1"
+      },
+      {
+        "addr": "0xcb5504",
+        "defines": [
+          "rbx"
+        ],
+        "id": 30,
+        "kind": "instruction",
+        "text": "bsr bx, cx"
+      },
+      {
+        "addr": "0xcb5508",
+        "defines": [],
+        "id": 31,
+        "kind": "instruction",
+        "text": "neg ebp"
+      },
+      {
+        "addr": "0xcb550a",
+        "defines": [
+          "rsi"
+        ],
+        "id": 32,
+        "kind": "instruction",
+        "text": "not si"
+      },
+      {
+        "addr": "0xcb550d",
+        "defines": [],
+        "id": 33,
+        "kind": "instruction",
+        "text": "ror ebp, 2"
+      },
+      {
+        "addr": "0xcb5510",
+        "defines": [
+          "rdx"
+        ],
+        "id": 34,
+        "kind": "instruction",
+        "text": "shr dx, 0xd8"
+      },
+      {
+        "addr": "0xcb5514",
+        "defines": [
+          "rdi"
+        ],
+        "id": 35,
+        "kind": "instruction",
+        "text": "adc di, 0x133f"
+      },
+      {
+        "addr": "0xcb5519",
+        "defines": [
+          "rbx"
+        ],
+        "id": 36,
+        "kind": "instruction",
+        "text": "shld ebx, ebp, 0x4b"
+      },
+      {
+        "addr": "0xcb551d",
+        "defines": [],
+        "id": 37,
+        "kind": "instruction",
+        "text": "neg ebp"
+      },
+      {
+        "addr": "0xcb551f",
+        "defines": [
+          "rdi"
+        ],
+        "id": 38,
+        "kind": "instruction",
+        "text": "sub di, ax"
+      },
+      {
+        "addr": "0xcb5522",
+        "defines": [
+          "rcx"
+        ],
+        "id": 39,
+        "kind": "instruction",
+        "text": "shr ch, cl"
+      },
+      {
+        "addr": "0xcb5524",
+        "defines": [],
+        "id": 40,
+        "kind": "instruction",
+        "text": "lea ebp, [ebp+eax]"
+      },
+      {
+        "addr": "0xcb5528",
+        "defines": [
+          "rsi"
+        ],
+        "id": 41,
+        "kind": "instruction",
+        "text": "mov esi, esp"
+      },
+      {
+        "addr": "0xcb552a",
+        "defines": [],
+        "id": 42,
+        "kind": "instruction",
+        "text": "sub esp, 0xc0"
+      },
+      {
+        "addr": "0xcb5530",
+        "defines": [],
+        "id": 43,
+        "kind": "instruction",
+        "text": "bt dx, si"
+      },
+      {
+        "addr": "0xcb5534",
+        "defines": [
+          "rcx"
+        ],
+        "id": 44,
+        "kind": "instruction",
+        "text": "sar cx, 0x8f"
+      },
+      {
+        "addr": "0xcb5538",
+        "defines": [
+          "rdx"
+        ],
+        "id": 45,
+        "kind": "instruction",
+        "text": "sub edx, ebx"
+      },
+      {
+        "addr": "0xcb553a",
+        "defines": [
+          "rbx"
+        ],
+        "id": 46,
+        "kind": "instruction",
+        "text": "mov ebx, ebp"
+      },
+      {
+        "addr": "0xcb553c",
+        "defines": [
+          "rdx"
+        ],
+        "id": 47,
+        "kind": "instruction",
+        "text": "mov edx, 0"
+      },
+      {
+        "addr": "0xcb5541",
+        "defines": [
+          "rbx"
+        ],
+        "id": 48,
+        "kind": "instruction",
+        "text": "sub ebx, edx"
+      },
+      {
+        "addr": "0xcb5543",
+        "defines": [
+          "rcx"
+        ],
+        "id": 49,
+        "kind": "instruction",
+        "text": "adc cl, cl"
+      },
+      {
+        "addr": "0xcb5545",
+        "defines": [
+          "rcx"
+        ],
+        "id": 50,
+        "kind": "instruction",
+        "text": "setge ch"
+      },
+      {
+        "addr": "0xcb5548",
+        "defines": [
+          "rdi"
+        ],
+        "id": 51,
+        "kind": "instruction",
+        "text": "shl di, 0x2c"
+      },
+      {
+        "addr": "0xcb554c",
+        "defines": [
+          "rdi"
+        ],
+        "id": 52,
+        "kind": "instruction",
+        "text": "lea edi, [0xcb554c]"
+      },
+      {
+        "addr": "0xcb5552",
+        "defines": [
+          "rcx"
+        ],
+        "id": 53,
+        "kind": "instruction",
+        "text": "mov ecx, edx"
+      },
+      {
+        "addr": "0xcb5554",
+        "defines": [],
+        "id": 54,
+        "kind": "instruction",
+        "text": "sub ebp, 4"
+      },
+      {
+        "addr": "0xcb555a",
+        "defines": [
+          "rcx"
+        ],
+        "id": 55,
+        "kind": "instruction",
+        "text": "sbb cl, 0xca"
+      },
+      {
+        "addr": "0xcb555d",
+        "defines": [
+          "rcx"
+        ],
+        "id": 56,
+        "kind": "instruction",
+        "text": "rcl ch, cl"
+      },
+      {
+        "addr": "0xcb555f",
+        "defines": [
+          "rcx"
+        ],
+        "id": 57,
+        "kind": "instruction",
+        "text": "shr ch, cl"
+      },
+      {
+        "addr": "0xcb5561",
+        "defines": [
+          "rcx"
+        ],
+        "id": 58,
+        "kind": "instruction",
+        "text": "mov ecx, [ebp]"
+      },
+      {
+        "addr": "0xcb5565",
+        "defines": [
+          "rcx"
+        ],
+        "id": 59,
+        "kind": "instruction",
+        "text": "xor ecx, ebx"
+      },
+      {
+        "addr": "0xcb5567",
+        "defines": [
+          "rcx"
+        ],
+        "id": 60,
+        "kind": "instruction",
+        "text": "xor ecx, 0x3bd75755"
+      },
+      {
+        "addr": "0xcb556d",
+        "defines": [
+          "rcx"
+        ],
+        "id": 61,
+        "kind": "instruction",
+        "text": "dec ecx"
+      },
+      {
+        "addr": "0xcb556e",
+        "defines": [
+          "rcx"
+        ],
+        "id": 62,
+        "kind": "instruction",
+        "text": "not ecx"
+      },
+      {
+        "addr": "0xcb5570",
+        "defines": [],
+        "id": 63,
+        "kind": "instruction",
+        "text": "cmp ebx, eax"
+      },
+      {
+        "addr": "0xcb5572",
+        "defines": [],
+        "id": 64,
+        "kind": "instruction",
+        "text": "jmp 0xe937a8"
+      },
+      {
+        "addr": "0xe6d995",
+        "defines": [],
+        "id": 65,
+        "kind": "instruction",
+        "text": "push edi"
+      },
+      {
+        "addr": "0xe6d996",
+        "defines": [],
+        "id": 66,
+        "kind": "instruction",
+        "text": "ret"
+      },
+      {
+        "addr": "0xe937a8",
+        "defines": [
+          "rcx"
+        ],
+        "id": 67,
+        "kind": "instruction",
+        "text": "lea ecx, [ecx+0xfb10d7c]"
+      },
+      {
+        "addr": "0xe937ae",
+        "defines": [
+          "rbx"
+        ],
+        "id": 68,
+        "kind": "instruction",
+        "text": "xor ebx, ecx"
+      },
+      {
+        "addr": "0xe937b0",
+        "defines": [
+          "rdi"
+        ],
+        "id": 69,
+        "kind": "instruction",
+        "text": "add edi, ecx"
+      },
+      {
+        "addr": "0xe937b2",
+        "defines": [],
+        "id": 70,
+        "kind": "instruction",
+        "text": "jmp 0xe6d995"
+      }
+    ],
+    "flow_parameter_uses": [],
+    "flow_parameters": [],
+    "flow_summary": {
+      "edges": 48,
+      "effects": 0,
+      "nodes": 71,
+      "parameters": [],
+      "truncated": false
+    },
+    "function": {
+      "basic_blocks": 3,
+      "body_ranges": [
+        [
+          "0xcb54b0",
+          "0xcb5577"
+        ],
+        [
+          "0xe6d995",
+          "0xe6d997"
+        ],
+        [
+          "0xe937a8",
+          "0xe937b7"
+        ]
+      ],
+      "callers": 1,
+      "calls_out": 0,
+      "default_name": "sub_cb54b0",
+      "discovered_by": "call",
+      "end": "0xe937b7",
+      "entry": "0xcb54b0",
+      "instructions": 71,
+      "jump_tables": [],
+      "name": "sub_cb54b0",
+      "name_source": "generated",
+      "returns": true,
+      "size": 216,
+      "tail_calls": 0,
+      "thunk_of": null,
+      "truncated": false,
+      "unresolved_indirect_jumps": 0
+    },
+    "incoming_references": [
+      {
+        "from": "0xc31c03",
+        "function": "entry",
+        "kind": "call",
+        "to": "0xcb54b0"
+      }
+    ],
+    "native_api": {
+      "api_calls_by_category": {},
+      "entry": "0xcb54b0",
+      "function": "sub_cb54b0",
+      "internal_calls": [],
+      "jump_tables": [],
+      "unresolved_indirect_calls": [],
+      "unresolved_indirect_jumps": 0
+    },
+    "outgoing_references": [
+      {
+        "from": "0xcb554c",
+        "kind": "data",
+        "name": null,
+        "to": "0xcb554c"
+      }
+    ],
+    "pseudocode": "int32_t sub_cb54b0()\n{\n    eax = edx;\n    __asm(\"cbw\");\n    ax = ~ax;\n    al = 0x91;\n    ebx = ax;\n    bl = ~bl;\n    __asm(\"pushfd\");\n    __asm(\"cmovnp si, sp\");\n    __asm(\"shld ax, dx, 0x18\");\n    bx = bh;\n    eax = 0;\n    __asm(\"btc edi, 0xc9\");\n    __asm(\"xadd ch, cl\");\n    __asm(\"bts bx, di\");\n    bh += dh;\n    ebp = ~ebp;\n    ebx <<= 0x34;\n    ebp = &arg_8b22b195;\n    di |= 0x32b1;\n    __asm(\"bsr bx, cx\");\n    ebp = -ebp;\n    si = ~si;\n    __asm(\"ror ebp, 2\");\n    dx >>= 0xd8;\n    di += 0x133f;\n    __asm(\"shld ebx, ebp, 0x4b\");\n    ebp = -ebp;\n    di -= ax;\n    ch >>= cl;\n    ebp = ebp + eax;\n    esi = esp;\n    __asm(\"bt dx, si\");\n    cx >>= 0x8f;\n    edx -= ebx;\n    ebx = ebp;\n    edx = 0;\n    ebx -= edx;\n    cl += cl;\n    __asm(\"setge ch\");\n    di <<= 0x2c;\n    edi = sub_cb554c;\n    ecx = edx;\n    cl -= 0xca;\n    __asm(\"rcl ch, cl\");\n    ch >>= cl;\n    ecx = arg_0;\n    ecx ^= ebx;\n    ecx ^= 0x3bd75755;\n    ecx--;\n    ecx = ~ecx;\n    ecx = ecx + 0xfb10d7c;\n    ebx ^= ecx;\n    edi += ecx;\n    return eax;\n}\n",
+    "referenced_names": [],
+    "referenced_strings": [],
+    "signature": "int32_t sub_cb54b0()",
+    "unresolved_calls": []
+  },
+  "summary": "sub_cb54b0 at 0xcb54b0: 3 blocks, 71 instructions, calls 0 functions, called from 1 places, uses 0 strings.",
+  "confidence": "inferred",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "linux-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "register_level",
+      "message": "variables are machine registers and stack slots; types are not recovered"
+    },
+    {
+      "code": "calling_convention_assumed",
+      "message": "call arguments follow the usual x86 convention and may be wrong for unusual functions"
+    },
+    {
+      "code": "conditions_from_flags",
+      "message": "branch conditions are rebuilt from the last compare and may be approximate"
+    },
+    {
+      "code": "inline_asm",
+      "message": "13 instructions have no C rule and are shown as __asm(...)"
+    },
+    {
+      "code": "pseudo_code_inferred",
+      "message": "the pseudo-C is a reading aid built by the clean-room lifter, not compiler output"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0xcb54b0",
+      "label": "sub_cb54b0"
+    }
+  ],
+  "links": []
+}

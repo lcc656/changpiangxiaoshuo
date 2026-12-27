@@ -1,0 +1,17 @@
+{
+  "id": "unk_81372580163a9276",
+  "revision": 1,
+  "question": "程序作者、原始发行渠道和文件声誉是否可信？",
+  "severity": "medium",
+  "domain": "provenance",
+  "status": "open",
+  "probes": [
+    "取得原始下载页面和发布者信息并核对 SHA-256",
+    "在 Windows 中检查目录签名与信誉，并查询多引擎哈希检测结果"
+  ],
+  "evidence_for": [
+    "ev_aada014ec7f4eb064c8d4accda9a4f9c7470f53c75a26d10503ce06cc196ffab",
+    "ev_5bbd240e8832f31a0f43e7a5e869ee76df1c3aff8c93cc3466e2bb6618e62cf1"
+  ],
+  "evidence_against": []
+}

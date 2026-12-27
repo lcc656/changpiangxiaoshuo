@@ -1,0 +1,440 @@
+{
+  "id": "ev_4aa02cca2a4eb4bfee1eeba351bb23676dcb55d682ef3e08bc9d0de3f8b2216f",
+  "subject": {
+    "kind": "pe",
+    "sha256": "bdf377de523ba68f34e6b707db09bf8a51c0b0ed8e93ed601287f7e7081835a2",
+    "name": "68f72d36-1b30-44e3-a7b3-499f337e91f2_QN精灵.exe"
+  },
+  "operation": "native_layout_show",
+  "params": {
+    "detail": "complete",
+    "path": "/workspace/.uploads/68f72d36-1b30-44e3-a7b3-499f337e91f2_QN精灵.exe"
+  },
+  "result": {
+    "architecture": "x86",
+    "bits": 32,
+    "details": {
+      "characteristics": "0x103",
+      "data_directories": [
+        {
+          "name": "export",
+          "rva": "0x9f5fa8",
+          "size": 3151
+        },
+        {
+          "name": "import",
+          "rva": "0xa44554",
+          "size": 540
+        },
+        {
+          "name": "resource",
+          "rva": "0x1057000",
+          "size": 287006
+        },
+        {
+          "name": "load_config",
+          "rva": "0x10557c0",
+          "size": 64
+        },
+        {
+          "name": "iat",
+          "rva": "0xa22000",
+          "size": 256
+        }
+      ],
+      "dll_characteristics": "0x8100",
+      "machine": "0x14c",
+      "pe32_plus": false,
+      "rich_header": null,
+      "sections": [
+        {
+          "characteristics": "0x60000020",
+          "name": ".text"
+        },
+        {
+          "characteristics": "0x40000040",
+          "name": ".rdata"
+        },
+        {
+          "characteristics": "0xc0000040",
+          "name": ".data"
+        },
+        {
+          "characteristics": "0x60000060",
+          "name": ".vmp0"
+        },
+        {
+          "characteristics": "0x60000060",
+          "name": ".vmp1"
+        },
+        {
+          "characteristics": "0x40000040",
+          "name": ".rsrc"
+        }
+      ],
+      "subsystem": "windows-gui"
+    },
+    "entry_point": "0xc31bfe",
+    "exports": [
+      {
+        "addr": "0x400000",
+        "name": "j�\u001fW\u0018�K2m9�I����k�KJ��)����1��a�o�{��q�@8�x��\n�om\b'/�\u0013���.Kr����Q�\u000e*�z�b�Lć\u0017\u0018����������j�����\u0012�phl�@V��\u001c�հ�7}\u001e/{�:�~GBw����\u0014{MpOaV�}D�K\"H�ԯi\u0005(� \u0016\u0002m\u000b���g������\u0019�P\u0013��\u0010U�2�\u0012��#�\b\u001b\u0005\u0013��=�+�U�\u000e3��q\u0003\u0003\u0015e�h₅i��6.�m$G*���r��&�N�3B��1\u0018\u0006i�۝��#c�\u0014�w˥u|\u0007����\u0014~\\\n�v�i�2�R�J\u0019�\u0016�`�m\u0014�FDƤ��\u0004\u000f�^�KJ\r�]�y\u0017X.�[�Y��r��ű\u0003�U!\t��\u001a\u0002&k�\u001a\u0011�&���\nL\u000b3�\r]V˧���5�x\t\u0005\u0018�T���¹�&�T�~D\u0015�����@%_s2}����T�\u0011��nD5v�\u0006}���'U�B�\u0007�ֻ\u000e�'��ۂ��/�d'��5���\u0001z���h�\u000b�''\u0004�F�\u0012U��L�1>�Q%�/�m\tA��\u0007�9\n\u0017\u0001��uW_#Ǧ�\u001eE���\u0010l��Y^��y�M�!���G�ͬ�Oe�p�\u001a\u0017\u0002��$f-\u000e~\u001d?(�0\u0016\\X�<\u0006�S�:c�\"�!���-�U�k�\u0013Q.�\u0016,�\u0013\u0004wr��z�E\u0007���5�[\u001f�Ո:�1Y��W^g������\t\u001eY���j)0�\u001a��h*�\u0013֧4Vl���u\u0015#h��r7��R!Q~>k!���N��/�|\u0006��`���*5�#'��\u0001�#r�,kV��s�\u001cQh|�\\>x���H�Ѡ\u001e$*܍!>�\u001b���׍��q��\u001f�\u0014P�C~�n,��\u0015\u0014\u0004{����\u0013\u0016a/��p(l\b<\u0010q��d\u000f$W��x�n���Ճ�ק¼KJ7K���\\�\u001fZ��5���T�X���YS~mQDGЮA\u0007��(I0\fA)�\u0014�Q�ya����aB\bn\u0006T�\u0015*�\u001d��vW�\t ����\u00199M�\u00146O��\r`���Ě\b\u0013_��������`��d��۴KZ�|��)��\b�\u001e{�\u0016p�%�56��zd�]~㗾pf�\u0015g�M�>��ʷ�\u0010����z\u000e�]��{�ԙh�\u0012���\u0016@�t�E��Xo��@���H�]��\ti{\u000f\u0012<��s��7W\u001f4<�JX�]\u001c��+�\u0018�\u00182\u0002%�E�-�)��y\u0017�.\\\u0007��jV�\u0012\u000e\r[�F�8\u000f�S�4\u0015���\u000b�.����%yd���\u0011���vW\u0012�F\fg�$b���V5\u001c�%\u001b�ބS��\u0016w�q�ܭ��v�|��������X^,@fo9����+V����ha��8П����Ģ�w,)\u001a���E�V��p\u0015�\u0007��{�\u0015��\\�HK��(\t�����\u0017��+�E�\u00050�$��Y�{#h��qԭ��\u0012�0\\U9\t.�ib��Q5x��{��^�\u00024�\u0006�����b�R>c\u0001���DńO����c:�4ԚU�>DQ�h�GR\u000f�~����`T��\u0018\u0006k\u001e<�l\u0002{�#�\u0012E\n��x�P NY덄�w�s(�LЦ\u0012��OW�H\u0003:�;\u0011���Sz�?T��+��<���@Wt�H:�\u0002�d/k\\ji�����\u0004���])\u000b\u001bx�l#���6K�������}�ٿ��ʘ~Щ�\u000f̷%�}�g�\u0011�*�,Tbj��b]K�����U�\u0012]�m�v�k6\u0006�����P��s2�ߚw��4�!i�\u0003�hY�\u0005�(\u0001ﺽO>���o�.\u0016U\f>�\u000e\u000b\u000e���N��\u001dBZ@�n�\u0016���v��\"��>\u0016o��(�B�\u0003�Q�\r��\u0010�n�ܰg����\u001a\u0002h�+Q�\t�E/�I��#\u0001u'b��/��fB(d�\u0018�+E&$�\u0013Kj��\u0016�\u0004�/��_v��Q\u0011p\u001d�9��ޑ�?\u0012�[�u��}ƨ��C_�${��\u001cj�~��\u001d~��\u0014�Y�xY޸�Ѯ�\u0014���~\u00167(�\u0004��j\u001b�����0Ĳf�jE�6L㷝\u0006�� �/\u0002�W��[P�\u0019�����>�k\u0006�[�ef�k�\"����Ŗ��i$૯{ǂ�|��^ܼ���29^�b�U\u0005\tE�K�]v�$o.Q�ͽ|��Jt�ym\r{�����+\u0019&��<Y\t'N�u���\u0013\u001f��\u0006��n�k\u0013=B9Ѫ�5�)��L���>\"��\u0017;>1�\u0011�Mt�'�A`Ĝh��h2\u0019�\u0013��#Z\"��B�Į\u0002�!+U�*�����hI�E}�'�\u000e��E�?�p��(�8d\u0010\u001b1]\u001b@\u0011�\u00124%\u0006�J��De\\�Ԣ�>'�����7\u000f\u000b}Q�/bi�<�\u0012o��#�E��\r0��_�,����Ŗ��'w���39T[I \u0006{9�X/�\u0017\u001b���R�\u001cޑ5H�&�'c`Ϫ��sգ�$\u0017En8\u0016��-�Ra/p�ޡ�����I����X�%\"rA��\u000eL\nZEƩ�3J��p_��,���\f�ͮ\u0015��ز��p�o�\u001a\u0015��hmd[Z\u0010��\u000eM�\rɷ!�̺\u0001��P��� \u0002DMhA\u0007\u001b�\"�\u0010}R��Y�3�:&E�}���rS�Eg� \u000b�y��v�\u0012�$�\u0018\u0001ذ{ {L�\u000e-��7�Yg��\t\u000b\u001dR\u0015y\t)�\u001a���]���\u000f�z~�\u000e\u0006�'��A\u0001��~o�\"�F���\u0017�M04�7\u0001R|�W�\t#:�\t�$Z�Zt�ޱ��LA�H\u0010\u0010�����\\�\u0012�K>�8BA��Ǣ\u001b���\u0005���U��G.�}�K�OFoG\u001bҁq�-\u000e��0��-�\u001eJ�~^4�������XF̺]\u001e�ֶ�.�[S��:1�?X�?` ��$�r�9���%\u0012]��M��?��\u0019%I���3��T������y�\u0010��Պ��8֌i�\u0014�:h\u0006�c���\\?�\u001ab\u0013>3'��\"��\u0016�KMW\"�7�H��m�\u0017\\�\u0010Z\u0015FRFyu��M\u0001\u0004o�v\u0016�7ᛡ\tvRg��\u000b�\u000b�\u0007\u0011V��DE1ɮ�^�lC~&\u001b���?.6\u000b���Ŵ\u0017\u0005O���aJf%�#\tW�R3\u0016*�22\u0011\u001esI/Q��\u0016��\t�A���-���\u001eH�8\u001e���-\r����M&\u0003,�('V��27��nŲH\u001e\t(�C\f۴�6k��*��XK(�Ӗiѣ���\u0002si�\u0016���!��q�$�Z��\r�\u0005=W�Iq�C�\r2�\f$\u00158G���-\u0003cw�Σ���\u0012oБ}�s�}\t�x�\u001f\n����\u0017��b)����4A�c���g��J\u001c\f\u000e�,����\u000eDC@uH�6Ee���\u0004_�:H�2m�\r\b\u001d:S�!n�j\u0011���q��b��\u0013��\b\u000f~\u001a��\\=Z�wX�V�\u0010\u0019p�l����\u0002�W�\b�̋��Ҿ��X\n\u0006�UK��\u0007>E�\u0019W�M�D\\��1���;�\t\u0013=�SBƳgqr*�!���N\u0019gIy�H�_`�`�Q+^\u001dF��9;-�-�\b\"f��[ffw�\u0016\u0014�+�~���{:��jҿ]!ߒ�wJ��L�`I*�z�y�N\u0017Q��?]��n��S�a�c�k��-�j�\u0004&\u0002\u0006CJ�U^�\b\u000bG��I�0��g���ʈ\n\"W\b�D�@��\u0005W�:s��\u000f%���{\u0006�\u001cL\u0014��+ `n�߳tQ0�l\u000b�.c�;U�\r�\u001a�R�^)�z@s5[h��)\u0018Lr�E�lh\u0018g�_ \t�Z�.ʦ�SI+��:G�\u000e��<j3\"�݂*�\u0014�7U�V\u000f/�7?��Kԣ׌)P\u0011Ӿer`Y�8=��5e"
+      }
+    ],
+    "format": "pe",
+    "image_base": "0x400000",
+    "imports": [
+      {
+        "library": "KERNEL32.dll",
+        "name": "GetVersionExW",
+        "slot": "0xe22000"
+      },
+      {
+        "library": "USER32.dll",
+        "name": "LockWindowUpdate",
+        "slot": "0xe22008"
+      },
+      {
+        "library": "GDI32.dll",
+        "name": "ExtSelectClipRgn",
+        "slot": "0xe22010"
+      },
+      {
+        "library": "MSIMG32.dll",
+        "name": "TransparentBlt",
+        "slot": "0xe22018"
+      },
+      {
+        "library": "COMDLG32.dll",
+        "name": "GetFileTitleW",
+        "slot": "0xe22020"
+      },
+      {
+        "library": "WINSPOOL.DRV",
+        "name": "ClosePrinter",
+        "slot": "0xe22028"
+      },
+      {
+        "library": "ADVAPI32.dll",
+        "name": "RegEnumValueW",
+        "slot": "0xe22030"
+      },
+      {
+        "library": "SHELL32.dll",
+        "name": "SHFileOperationW",
+        "slot": "0xe22038"
+      },
+      {
+        "library": "COMCTL32.dll",
+        "name": "_TrackMouseEvent",
+        "slot": "0xe22040"
+      },
+      {
+        "library": "SHLWAPI.dll",
+        "name": "PathFindExtensionW",
+        "slot": "0xe22048"
+      },
+      {
+        "library": "ole32.dll",
+        "name": "CoFreeUnusedLibraries",
+        "slot": "0xe22050"
+      },
+      {
+        "library": "OLEAUT32.dll",
+        "name": "OLEAUT32#10",
+        "ordinal": 10,
+        "slot": "0xe22058"
+      },
+      {
+        "library": "oledlg.dll",
+        "name": "OleUIBusyW",
+        "slot": "0xe22060"
+      },
+      {
+        "library": "urlmon.dll",
+        "name": "UrlMkSetSessionOption",
+        "slot": "0xe22068"
+      },
+      {
+        "library": "gdiplus.dll",
+        "name": "GdipSetInterpolationMode",
+        "slot": "0xe22070"
+      },
+      {
+        "library": "WININET.dll",
+        "name": "InternetGetCookieExW",
+        "slot": "0xe22078"
+      },
+      {
+        "library": "UxTheme.dll",
+        "name": "CloseThemeData",
+        "slot": "0xe22080"
+      },
+      {
+        "library": "WS2_32.dll",
+        "name": "WS2_32#111",
+        "ordinal": 111,
+        "slot": "0xe22088"
+      },
+      {
+        "library": "OLEACC.dll",
+        "name": "LresultFromObject",
+        "slot": "0xe22090"
+      },
+      {
+        "library": "IMM32.dll",
+        "name": "ImmReleaseContext",
+        "slot": "0xe22098"
+      },
+      {
+        "library": "WINMM.dll",
+        "name": "mciSendStringW",
+        "slot": "0xe220a0"
+      },
+      {
+        "library": "WTSAPI32.dll",
+        "name": "WTSSendMessageW",
+        "slot": "0xe220a8"
+      },
+      {
+        "library": "KERNEL32.dll",
+        "name": "VirtualQuery",
+        "slot": "0xe220b0"
+      },
+      {
+        "library": "USER32.dll",
+        "name": "GetUserObjectInformationW",
+        "slot": "0xe220b8"
+      },
+      {
+        "library": "KERNEL32.dll",
+        "name": "LocalAlloc",
+        "slot": "0xe220c0"
+      },
+      {
+        "library": "KERNEL32.dll",
+        "name": "LocalFree",
+        "slot": "0xe220c4"
+      },
+      {
+        "library": "KERNEL32.dll",
+        "name": "GetModuleFileNameW",
+        "slot": "0xe220c8"
+      },
+      {
+        "library": "KERNEL32.dll",
+        "name": "GetProcessAffinityMask",
+        "slot": "0xe220cc"
+      },
+      {
+        "library": "KERNEL32.dll",
+        "name": "SetProcessAffinityMask",
+        "slot": "0xe220d0"
+      },
+      {
+        "library": "KERNEL32.dll",
+        "name": "SetThreadAffinityMask",
+        "slot": "0xe220d4"
+      },
+      {
+        "library": "KERNEL32.dll",
+        "name": "Sleep",
+        "slot": "0xe220d8"
+      },
+      {
+        "library": "KERNEL32.dll",
+        "name": "ExitProcess",
+        "slot": "0xe220dc"
+      },
+      {
+        "library": "KERNEL32.dll",
+        "name": "FreeLibrary",
+        "slot": "0xe220e0"
+      },
+      {
+        "library": "KERNEL32.dll",
+        "name": "LoadLibraryA",
+        "slot": "0xe220e4"
+      },
+      {
+        "library": "KERNEL32.dll",
+        "name": "GetModuleHandleA",
+        "slot": "0xe220e8"
+      },
+      {
+        "library": "KERNEL32.dll",
+        "name": "GetProcAddress",
+        "slot": "0xe220ec"
+      },
+      {
+        "library": "USER32.dll",
+        "name": "GetProcessWindowStation",
+        "slot": "0xe220f4"
+      },
+      {
+        "library": "USER32.dll",
+        "name": "GetUserObjectInformationW",
+        "slot": "0xe220f8"
+      }
+    ],
+    "info": {
+      "linker_version": "10.0",
+      "subsystem": "windows-gui",
+      "timestamp": "1461567514"
+    },
+    "kind": "executable",
+    "linkage": {
+      "exports": 1,
+      "imports": 38,
+      "interpreter": null,
+      "libraries": [
+        "ADVAPI32.dll",
+        "COMCTL32.dll",
+        "COMDLG32.dll",
+        "GDI32.dll",
+        "IMM32.dll",
+        "KERNEL32.dll",
+        "MSIMG32.dll",
+        "OLEACC.dll",
+        "OLEAUT32.dll",
+        "SHELL32.dll",
+        "SHLWAPI.dll",
+        "USER32.dll",
+        "UxTheme.dll",
+        "WININET.dll",
+        "WINMM.dll",
+        "WINSPOOL.DRV",
+        "WS2_32.dll",
+        "WTSAPI32.dll",
+        "gdiplus.dll",
+        "ole32.dll",
+        "oledlg.dll",
+        "urlmon.dll"
+      ],
+      "rpath": null,
+      "runpath": null,
+      "soname": null
+    },
+    "mitigations": {
+      "canary": false,
+      "code_signature": null,
+      "control_flow_guard": false,
+      "encrypted": null,
+      "fortify": null,
+      "high_entropy_va": false,
+      "no_seh": false,
+      "nx": true,
+      "pie": false,
+      "relro": null,
+      "stripped": true
+    },
+    "relocation_count": 0,
+    "relocations": [],
+    "sections": [
+      {
+        "addr": "0x401000",
+        "alloc": true,
+        "exec": true,
+        "file_offset": null,
+        "file_size": 0,
+        "kind": "code",
+        "name": ".text",
+        "read": true,
+        "size": 1615020,
+        "write": false
+      },
+      {
+        "addr": "0x58c000",
+        "alloc": true,
+        "exec": false,
+        "file_offset": null,
+        "file_size": 0,
+        "kind": "rodata",
+        "name": ".rdata",
+        "read": true,
+        "size": 344242,
+        "write": false
+      },
+      {
+        "addr": "0x5e1000",
+        "alloc": true,
+        "exec": false,
+        "file_offset": null,
+        "file_size": 0,
+        "kind": "data",
+        "name": ".data",
+        "read": true,
+        "size": 155516,
+        "write": true
+      },
+      {
+        "addr": "0x607000",
+        "alloc": true,
+        "exec": true,
+        "file_offset": null,
+        "file_size": 0,
+        "kind": "code",
+        "name": ".vmp0",
+        "read": true,
+        "size": 6089445,
+        "write": false
+      },
+      {
+        "addr": "0xbd6000",
+        "alloc": true,
+        "entropy": 7.980657577514648,
+        "exec": true,
+        "file_offset": 1024,
+        "file_size": 8915392,
+        "kind": "code",
+        "name": ".vmp1",
+        "read": true,
+        "size": 8915392,
+        "write": false
+      },
+      {
+        "addr": "0x1457000",
+        "alloc": true,
+        "entropy": 4.0365681648254395,
+        "exec": false,
+        "file_offset": 8916480,
+        "file_size": 287006,
+        "kind": "rodata",
+        "name": ".rsrc",
+        "read": true,
+        "size": 287006,
+        "write": false
+      }
+    ],
+    "segments": [],
+    "symbols": [],
+    "warnings": []
+  },
+  "summary": "PE (Windows) executable (x86): 6 sections, 0 symbols, 0 relocations; NX yes, PIE no, RELRO n/a, canary no.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "linux-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "pe_base_relocations",
+      "message": "PE base relocations are counted by the loader, not listed"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "file_offset",
+      "value": "0x0"
+    }
+  ],
+  "links": []
+}

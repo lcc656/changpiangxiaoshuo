@@ -1,0 +1,437 @@
+{
+  "id": "ev_e001fdaecfff13af6c7a95a9be3b4db79b1cfaa14cab525d91d37dbceef66a16",
+  "subject": {
+    "kind": "pe",
+    "sha256": "bdf377de523ba68f34e6b707db09bf8a51c0b0ed8e93ed601287f7e7081835a2",
+    "name": "68f72d36-1b30-44e3-a7b3-499f337e91f2_QN精灵.exe"
+  },
+  "operation": "native_function_study",
+  "params": {
+    "function": "0xc31bfe"
+  },
+  "result": {
+    "assembly": [
+      {
+        "address": "0xc31bfe",
+        "text": "push 0x878cb547"
+      },
+      {
+        "address": "0xc31c03",
+        "text": "call 0xcb54b0"
+      },
+      {
+        "address": "0xc31c08",
+        "text": "inc eax"
+      },
+      {
+        "address": "0xc31c09",
+        "text": "test edx, esi"
+      },
+      {
+        "address": "0xc31c0b",
+        "text": "test ebx, 0x62490bff"
+      },
+      {
+        "address": "0xc31c11",
+        "text": "xor eax, 0x12636e15"
+      },
+      {
+        "address": "0xc31c16",
+        "text": "jmp 0xccaa35"
+      },
+      {
+        "address": "0xccaa35",
+        "text": "dec eax"
+      },
+      {
+        "address": "0xccaa36",
+        "text": "test ah, ch"
+      },
+      {
+        "address": "0xccaa38",
+        "text": "xor ebx, eax"
+      },
+      {
+        "address": "0xccaa3a",
+        "text": "cmp ebx, esi"
+      },
+      {
+        "address": "0xccaa3c",
+        "text": "cmc"
+      },
+      {
+        "address": "0xccaa3d",
+        "text": "cmp di, 0xed3"
+      },
+      {
+        "address": "0xccaa42",
+        "text": "add ebp, eax"
+      },
+      {
+        "address": "0xccaa44",
+        "text": "jmp 0xcf77d0"
+      },
+      {
+        "address": "0xcf77d0",
+        "text": "push ebp"
+      },
+      {
+        "address": "0xcf77d1",
+        "text": "ret"
+      }
+    ],
+    "basic_blocks": [
+      {
+        "end": "0xc31c1b",
+        "insns": 7,
+        "start": "0xc31bfe",
+        "succs": [
+          "0xccaa35"
+        ],
+        "term": "jump"
+      },
+      {
+        "end": "0xccaa49",
+        "insns": 8,
+        "start": "0xccaa35",
+        "succs": [
+          "0xcf77d0"
+        ],
+        "term": "jump"
+      },
+      {
+        "end": "0xcf77d2",
+        "insns": 2,
+        "start": "0xcf77d0",
+        "succs": [],
+        "term": "return"
+      }
+    ],
+    "callees": [
+      {
+        "import": false,
+        "indirect": false,
+        "name": "sub_cb54b0",
+        "site": "0xc31c03",
+        "target": "0xcb54b0"
+      }
+    ],
+    "callers": [],
+    "comments": [],
+    "flow_edges": [
+      {
+        "from": 1,
+        "register": "rax",
+        "to": 2
+      },
+      {
+        "from": 1,
+        "register": "rdx",
+        "to": 3
+      },
+      {
+        "from": 2,
+        "register": "rax",
+        "to": 5
+      },
+      {
+        "from": 5,
+        "register": "rax",
+        "to": 7
+      },
+      {
+        "from": 7,
+        "register": "rax",
+        "to": 8
+      },
+      {
+        "from": 1,
+        "register": "rcx",
+        "to": 8
+      },
+      {
+        "from": 7,
+        "register": "rax",
+        "to": 9
+      },
+      {
+        "from": 9,
+        "register": "rbx",
+        "to": 10
+      },
+      {
+        "from": 7,
+        "register": "rax",
+        "to": 13
+      },
+      {
+        "from": 7,
+        "register": "rax",
+        "to": 16
+      }
+    ],
+    "flow_effects": [
+      {
+        "addr": "0xc31c03",
+        "inputs": [],
+        "kind": "call",
+        "text": "sub_cb54b0"
+      }
+    ],
+    "flow_nodes": [
+      {
+        "addr": "0xc31bfe",
+        "defines": [],
+        "id": 0,
+        "kind": "instruction",
+        "text": "push 0x878cb547"
+      },
+      {
+        "addr": "0xc31c03",
+        "defines": [
+          "rax",
+          "rcx",
+          "rdx"
+        ],
+        "id": 1,
+        "kind": "instruction",
+        "text": "call 0xcb54b0"
+      },
+      {
+        "addr": "0xc31c08",
+        "defines": [
+          "rax"
+        ],
+        "id": 2,
+        "kind": "instruction",
+        "text": "inc eax"
+      },
+      {
+        "addr": "0xc31c09",
+        "defines": [],
+        "id": 3,
+        "kind": "instruction",
+        "text": "test edx, esi"
+      },
+      {
+        "addr": "0xc31c0b",
+        "defines": [],
+        "id": 4,
+        "kind": "instruction",
+        "text": "test ebx, 0x62490bff"
+      },
+      {
+        "addr": "0xc31c11",
+        "defines": [
+          "rax"
+        ],
+        "id": 5,
+        "kind": "instruction",
+        "text": "xor eax, 0x12636e15"
+      },
+      {
+        "addr": "0xc31c16",
+        "defines": [],
+        "id": 6,
+        "kind": "instruction",
+        "text": "jmp 0xccaa35"
+      },
+      {
+        "addr": "0xccaa35",
+        "defines": [
+          "rax"
+        ],
+        "id": 7,
+        "kind": "instruction",
+        "text": "dec eax"
+      },
+      {
+        "addr": "0xccaa36",
+        "defines": [],
+        "id": 8,
+        "kind": "instruction",
+        "text": "test ah, ch"
+      },
+      {
+        "addr": "0xccaa38",
+        "defines": [
+          "rbx"
+        ],
+        "id": 9,
+        "kind": "instruction",
+        "text": "xor ebx, eax"
+      },
+      {
+        "addr": "0xccaa3a",
+        "defines": [],
+        "id": 10,
+        "kind": "instruction",
+        "text": "cmp ebx, esi"
+      },
+      {
+        "addr": "0xccaa3c",
+        "defines": [],
+        "id": 11,
+        "kind": "instruction",
+        "text": "cmc"
+      },
+      {
+        "addr": "0xccaa3d",
+        "defines": [],
+        "id": 12,
+        "kind": "instruction",
+        "text": "cmp di, 0xed3"
+      },
+      {
+        "addr": "0xccaa42",
+        "defines": [],
+        "id": 13,
+        "kind": "instruction",
+        "text": "add ebp, eax"
+      },
+      {
+        "addr": "0xccaa44",
+        "defines": [],
+        "id": 14,
+        "kind": "instruction",
+        "text": "jmp 0xcf77d0"
+      },
+      {
+        "addr": "0xcf77d0",
+        "defines": [],
+        "id": 15,
+        "kind": "instruction",
+        "text": "push ebp"
+      },
+      {
+        "addr": "0xcf77d1",
+        "defines": [],
+        "id": 16,
+        "kind": "instruction",
+        "text": "ret"
+      }
+    ],
+    "flow_parameter_uses": [],
+    "flow_parameters": [],
+    "flow_summary": {
+      "edges": 10,
+      "effects": 1,
+      "nodes": 17,
+      "parameters": [],
+      "truncated": false
+    },
+    "function": {
+      "basic_blocks": 3,
+      "body_ranges": [
+        [
+          "0xc31bfe",
+          "0xc31c1b"
+        ],
+        [
+          "0xccaa35",
+          "0xccaa49"
+        ],
+        [
+          "0xcf77d0",
+          "0xcf77d2"
+        ]
+      ],
+      "callers": 0,
+      "calls_out": 1,
+      "default_name": "entry",
+      "discovered_by": "entry_point",
+      "end": "0xcf77d2",
+      "entry": "0xc31bfe",
+      "instructions": 17,
+      "jump_tables": [],
+      "name": "entry",
+      "name_source": "entry_point",
+      "returns": true,
+      "size": 51,
+      "tail_calls": 0,
+      "thunk_of": null,
+      "truncated": false,
+      "unresolved_indirect_jumps": 0
+    },
+    "incoming_references": [],
+    "native_api": {
+      "api_calls_by_category": {},
+      "entry": "0xc31bfe",
+      "function": "entry",
+      "internal_calls": [
+        {
+          "name": "sub_cb54b0",
+          "site": "0xc31c03",
+          "target": "0xcb54b0"
+        }
+      ],
+      "jump_tables": [],
+      "unresolved_indirect_calls": [],
+      "unresolved_indirect_jumps": 0
+    },
+    "outgoing_references": [
+      {
+        "from": "0xc31c03",
+        "kind": "call",
+        "name": "sub_cb54b0",
+        "to": "0xcb54b0"
+      }
+    ],
+    "pseudocode": "int32_t entry()\n{\n    eax = sub_cb54b0(0x878cb547);\n    eax++;\n    eax ^= 0x12636e15;\n    eax--;\n    ebx ^= eax;\n    __asm(\"cmc\");\n    return eax;\n}\n",
+    "referenced_names": [
+      {
+        "from": "0xc31c03",
+        "kind": "call",
+        "name": "sub_cb54b0",
+        "to": "0xcb54b0"
+      }
+    ],
+    "referenced_strings": [],
+    "signature": "int32_t entry()",
+    "unresolved_calls": []
+  },
+  "summary": "entry at 0xc31bfe: 3 blocks, 17 instructions, calls 1 functions, called from 0 places, uses 0 strings.",
+  "confidence": "inferred",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "linux-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "register_level",
+      "message": "variables are machine registers and stack slots; types are not recovered"
+    },
+    {
+      "code": "calling_convention_assumed",
+      "message": "call arguments follow the usual x86 convention and may be wrong for unusual functions"
+    },
+    {
+      "code": "conditions_from_flags",
+      "message": "branch conditions are rebuilt from the last compare and may be approximate"
+    },
+    {
+      "code": "inline_asm",
+      "message": "1 instructions have no C rule and are shown as __asm(...)"
+    },
+    {
+      "code": "pseudo_code_inferred",
+      "message": "the pseudo-C is a reading aid built by the clean-room lifter, not compiler output"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0xc31bfe",
+      "label": "entry"
+    }
+  ],
+  "links": []
+}

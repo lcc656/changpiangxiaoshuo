@@ -1,0 +1,18 @@
+{
+  "id": "unk_a998e185c526f618",
+  "revision": 1,
+  "question": "脱壳后的原始业务逻辑、网络端点、文件与注册表修改、持久化以及 Cookie 访问行为是什么？",
+  "severity": "high",
+  "domain": "protected-runtime-behavior",
+  "status": "open",
+  "probes": [
+    "在隔离、可回滚且无真实凭据的 Windows 虚拟机中记录进程、文件、注册表和网络行为",
+    "在脱壳后提取内存镜像，再对原始代码重跑函数、字符串和 API 交叉引用分析"
+  ],
+  "evidence_for": [
+    "ev_c3d6bd560df32c5958e04c572d766e6bcaf51a57b79ea4c9baabb08f3cf21278",
+    "ev_e001fdaecfff13af6c7a95a9be3b4db79b1cfaa14cab525d91d37dbceef66a16",
+    "ev_45844952aa38e00b70cb4a2badc2fa7a78bbe6824fe5c085246e7f369eb0ff13"
+  ],
+  "evidence_against": []
+}

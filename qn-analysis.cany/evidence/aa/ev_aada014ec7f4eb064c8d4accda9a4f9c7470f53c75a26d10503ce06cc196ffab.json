@@ -1,0 +1,49 @@
+{
+  "id": "ev_aada014ec7f4eb064c8d4accda9a4f9c7470f53c75a26d10503ce06cc196ffab",
+  "subject": {
+    "kind": "pe",
+    "sha256": "bdf377de523ba68f34e6b707db09bf8a51c0b0ed8e93ed601287f7e7081835a2",
+    "name": "68f72d36-1b30-44e3-a7b3-499f337e91f2_QN精灵.exe"
+  },
+  "operation": "native_publisher_show",
+  "params": {
+    "path": "/workspace/.uploads/68f72d36-1b30-44e3-a7b3-499f337e91f2_QN精灵.exe"
+  },
+  "result": {
+    "file_hash": null,
+    "has_signature_block": false,
+    "path": "/workspace/.uploads/68f72d36-1b30-44e3-a7b3-499f337e91f2_QN精灵.exe",
+    "signature_check": null,
+    "signed": false,
+    "signer": null,
+    "table": null
+  },
+  "summary": "This file has no signature block.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "linux-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "catalog_possible",
+      "message": "No signature block in the file doesn't prove it's unsigned to Windows: a system catalog may vouch for it from outside, which this can't see."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "/workspace/.uploads/68f72d36-1b30-44e3-a7b3-499f337e91f2_QN精灵.exe"
+    }
+  ],
+  "links": [],
+  "carries_target_content": true
+}

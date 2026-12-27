@@ -1,0 +1,64 @@
+{
+  "id": "ev_72743aba12876f8db2efff3960ea74fdca437d6d327780f0448d8a0373a3ad88",
+  "subject": {
+    "kind": "pe",
+    "sha256": "bdf377de523ba68f34e6b707db09bf8a51c0b0ed8e93ed601287f7e7081835a2",
+    "name": "68f72d36-1b30-44e3-a7b3-499f337e91f2_QN精灵.exe"
+  },
+  "operation": "native_functions_list",
+  "params": {
+    "limit": 100,
+    "offset": 0
+  },
+  "result": {
+    "functions": [
+      {
+        "address": "0xc31bfe",
+        "blocks": 3,
+        "found_by": "entry_point",
+        "instructions": 17,
+        "name": "entry",
+        "name_source": "entry_point",
+        "size": 51,
+        "thunk_of": null
+      },
+      {
+        "address": "0xcb54b0",
+        "blocks": 3,
+        "found_by": "call",
+        "instructions": 71,
+        "name": "sub_cb54b0",
+        "name_source": "generated",
+        "size": 216,
+        "thunk_of": null
+      }
+    ],
+    "total": 2
+  },
+  "summary": "2 functions (showing 2).",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "linux-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "stripped_binary",
+      "message": "no local symbols: most function names are generated (sub_…)"
+    },
+    {
+      "code": "static_analysis_only",
+      "message": "functions reached only through computed pointers or at run time may be missing; absence is not proof"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 2,
+    "total": 2
+  },
+  "locations": [],
+  "links": []
+}

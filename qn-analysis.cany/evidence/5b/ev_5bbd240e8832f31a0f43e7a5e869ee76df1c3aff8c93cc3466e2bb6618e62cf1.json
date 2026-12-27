@@ -1,0 +1,146 @@
+{
+  "id": "ev_5bbd240e8832f31a0f43e7a5e869ee76df1c3aff8c93cc3466e2bb6618e62cf1",
+  "subject": {
+    "kind": "pe",
+    "sha256": "bdf377de523ba68f34e6b707db09bf8a51c0b0ed8e93ed601287f7e7081835a2",
+    "name": "68f72d36-1b30-44e3-a7b3-499f337e91f2_QN精灵.exe"
+  },
+  "operation": "native_pe_resources_list",
+  "params": {
+    "max_entries": 16384,
+    "path": "/workspace/.uploads/68f72d36-1b30-44e3-a7b3-499f337e91f2_QN精灵.exe"
+  },
+  "result": {
+    "entries": [
+      {
+        "codepage": 1252,
+        "file_offset": 9202336,
+        "language": 2052,
+        "name": "128",
+        "rva": "0x109cca0",
+        "sha256": "7a8c3cc464084801dd02d698431889c226289831e19182fe37be988976f72ca4",
+        "size": 62,
+        "type": "RT_GROUP_ICON"
+      },
+      {
+        "codepage": 0,
+        "file_offset": 8916928,
+        "language": 2052,
+        "name": "1",
+        "rva": "0x10571c0",
+        "sha256": "32c2dc7c321f22708e88a812d043a3b5a4706225f614d356f15900a03570e820",
+        "size": 270376,
+        "type": "RT_ICON"
+      },
+      {
+        "codepage": 0,
+        "file_offset": 9187304,
+        "language": 2052,
+        "name": "2",
+        "rva": "0x10991e8",
+        "sha256": "1038f2e288d8d23153d96a87637390c32fc1a8bbbf0cc325406d3222687c62d3",
+        "size": 9640,
+        "type": "RT_ICON"
+      },
+      {
+        "codepage": 0,
+        "file_offset": 9196944,
+        "language": 2052,
+        "name": "3",
+        "rva": "0x109b790",
+        "sha256": "1c329661d472e985b84287fbfa292d8309c6afe80c58f9508f0b8bc598612d6a",
+        "size": 4264,
+        "type": "RT_ICON"
+      },
+      {
+        "codepage": 0,
+        "file_offset": 9201208,
+        "language": 2052,
+        "name": "4",
+        "rva": "0x109c838",
+        "sha256": "40c9774b4db0304c1dd4dac684d0fd0619e0ca8b7b76c3cfa28d8475100647a5",
+        "size": 1128,
+        "type": "RT_ICON"
+      },
+      {
+        "codepage": 1252,
+        "file_offset": 9202620,
+        "language": 1033,
+        "name": "1",
+        "rva": "0x109cdbc",
+        "sha256": "6fa19d63f64aa6ba1247c8e1aa8941eb68f4d0b60853c4cd6cfdd3cb57df37d1",
+        "size": 866,
+        "type": "RT_MANIFEST"
+      },
+      {
+        "codepage": 1252,
+        "file_offset": 9202400,
+        "language": 2052,
+        "name": "1",
+        "rva": "0x109cce0",
+        "sha256": "4b88e0c63daddc7703b1272ea4ab517a74ae54030acf88d2253c7757946c3b97",
+        "size": 220,
+        "type": "RT_VERSION"
+      }
+    ],
+    "icon_groups": [
+      {
+        "icons": [
+          {
+            "bit_count": 32,
+            "bytes": 270376,
+            "height": 256,
+            "icon_id": 1,
+            "width": 256
+          },
+          {
+            "bit_count": 32,
+            "bytes": 9640,
+            "height": 48,
+            "icon_id": 2,
+            "width": 48
+          },
+          {
+            "bit_count": 32,
+            "bytes": 4264,
+            "height": 32,
+            "icon_id": 3,
+            "width": 32
+          },
+          {
+            "bit_count": 32,
+            "bytes": 1128,
+            "height": 16,
+            "icon_id": 4,
+            "width": 16
+          }
+        ],
+        "name": "128"
+      }
+    ],
+    "manifest": "<assembly xmlns=\"urn:schemas-microsoft-com:asm.v1\" manifestVersion=\"1.0\"><dependency><dependentAssembly><assemblyIdentity type=\"win32\" name=\"Microsoft.Windows.Common-Controls\" version=\"6.0.0.0\" processorArchitecture=\"x86\" publicKeyToken=\"6595b64144ccf1df\" language=\"*\"></assemblyIdentity></dependentAssembly></dependency><trustInfo xmlns=\"urn:schemas-microsoft-com:asm.v3\"><security><requestedPrivileges><requestedExecutionLevel level=\"requireAdministrator\" uiAccess=\"false\"></requestedExecutionLevel></requestedPrivileges></security></trustInfo><application xmlns=\"urn:schemas-microsoft-com:asm.v3\"><windowsSettings><ms_windowsSettings:dpiAware xmlns:ms_windowsSettings=\"http://schemas.microsoft.com/SMI/2005/WindowsSettings\" xmlns=\"http://schemas.microsoft.com/SMI/2005/WindowsSettings\">true</ms_windowsSettings:dpiAware></windowsSettings></application></assembly>",
+    "truncated": false,
+    "version": {
+      "file_version": "1.0.0.0",
+      "product_version": "1.0.0.0",
+      "strings": {}
+    }
+  },
+  "summary": "7 resources, 1 icon groups.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "linux-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "complete",
+    "examined": 7,
+    "total": 7
+  },
+  "locations": [],
+  "links": []
+}

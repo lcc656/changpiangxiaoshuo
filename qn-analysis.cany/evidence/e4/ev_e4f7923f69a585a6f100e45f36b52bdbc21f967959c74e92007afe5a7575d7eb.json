@@ -1,0 +1,184 @@
+{
+  "id": "ev_e4f7923f69a585a6f100e45f36b52bdbc21f967959c74e92007afe5a7575d7eb",
+  "subject": {
+    "kind": "pe",
+    "sha256": "bdf377de523ba68f34e6b707db09bf8a51c0b0ed8e93ed601287f7e7081835a2",
+    "name": "68f72d36-1b30-44e3-a7b3-499f337e91f2_QN精灵.exe"
+  },
+  "operation": "core_overview_show",
+  "params": {},
+  "result": {
+    "architecture": "x86",
+    "bits": 32,
+    "counts": {
+      "basic_blocks": 6,
+      "cross_references": 6,
+      "exports": 1,
+      "functions": 2,
+      "functions_with_generated_names": 1,
+      "imports": 38,
+      "instructions": 88,
+      "jump_tables": 0,
+      "strings": 16,
+      "symbols": 0
+    },
+    "discovered_by": {
+      "call": 1,
+      "entry_point": 1
+    },
+    "endianness": "little",
+    "entry_point": "0xc31bfe",
+    "file": "68f72d36-1b30-44e3-a7b3-499f337e91f2_QN精灵.exe",
+    "format": "pe",
+    "image_base": "0x400000",
+    "info": {
+      "linker_version": "10.0",
+      "subsystem": "windows-gui",
+      "timestamp": "1461567514"
+    },
+    "kind": "executable",
+    "libraries": [
+      "ADVAPI32.dll",
+      "COMCTL32.dll",
+      "COMDLG32.dll",
+      "GDI32.dll",
+      "IMM32.dll",
+      "KERNEL32.dll",
+      "MSIMG32.dll",
+      "OLEACC.dll",
+      "OLEAUT32.dll",
+      "SHELL32.dll",
+      "SHLWAPI.dll",
+      "USER32.dll",
+      "UxTheme.dll",
+      "WININET.dll",
+      "WINMM.dll",
+      "WINSPOOL.DRV",
+      "WS2_32.dll",
+      "WTSAPI32.dll",
+      "gdiplus.dll",
+      "ole32.dll",
+      "oledlg.dll",
+      "urlmon.dll"
+    ],
+    "mitigations": {
+      "canary": false,
+      "code_signature": null,
+      "control_flow_guard": false,
+      "encrypted": null,
+      "fortify": null,
+      "high_entropy_va": false,
+      "no_seh": false,
+      "nx": true,
+      "pie": false,
+      "relro": null,
+      "stripped": true
+    },
+    "section_count": 6,
+    "segments": [
+      {
+        "end": "0x58b4ac",
+        "entropy": null,
+        "kind": "code",
+        "name": ".text",
+        "perms": "r-x",
+        "size": 1615020,
+        "start": "0x401000"
+      },
+      {
+        "end": "0x5e00b2",
+        "entropy": null,
+        "kind": "rodata",
+        "name": ".rdata",
+        "perms": "r--",
+        "size": 344242,
+        "start": "0x58c000"
+      },
+      {
+        "end": "0x606f7c",
+        "entropy": null,
+        "kind": "data",
+        "name": ".data",
+        "perms": "rw-",
+        "size": 155516,
+        "start": "0x5e1000"
+      },
+      {
+        "end": "0xbd5ae5",
+        "entropy": null,
+        "kind": "code",
+        "name": ".vmp0",
+        "perms": "r-x",
+        "size": 6089445,
+        "start": "0x607000"
+      },
+      {
+        "end": "0x14569c0",
+        "entropy": 7.980657577514648,
+        "kind": "code",
+        "name": ".vmp1",
+        "perms": "r-x",
+        "size": 8915392,
+        "start": "0xbd6000"
+      },
+      {
+        "end": "0x149d11e",
+        "entropy": 4.0365681648254395,
+        "kind": "rodata",
+        "name": ".rsrc",
+        "perms": "r--",
+        "size": 287006,
+        "start": "0x1457000"
+      }
+    ],
+    "toolchain_hints": [
+      {
+        "category": "protector",
+        "evidence": "section .vmp0",
+        "id": "vmprotect",
+        "label": "VMProtect",
+        "strength": "strong"
+      },
+      {
+        "category": "packer",
+        "evidence": "section .vmp1 has entropy 7.98 bits/byte",
+        "id": "high_entropy",
+        "label": "Compressed or encrypted code",
+        "strength": "weak"
+      }
+    ],
+    "warnings": []
+  },
+  "summary": "PE (Windows) executable for x86 with 2 functions, 16 strings, 38 imports from 22 libraries.",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "linux-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "stripped_binary",
+      "message": "no local symbols: most function names are generated (sub_…)"
+    },
+    {
+      "code": "static_analysis_only",
+      "message": "functions reached only through computed pointers or at run time may be missing; absence is not proof"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0xc31bfe",
+      "label": "entry point"
+    }
+  ],
+  "links": []
+}

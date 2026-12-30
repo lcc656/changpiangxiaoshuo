@@ -1,0 +1,17 @@
+{
+  "currentSession": null,
+  "projectRoot": "/workspace/novels/三百年后我回来了",
+  "lastSuccessful": {
+    "id": "18ca5e15",
+    "status": "completed",
+    "startedAt": "2026-12-30T22:42:27.581351+00:00",
+    "updatedAt": "2026-12-30T22:43:46.515477+00:00",
+    "task": "写新书：立项《三百年后我回来了》（玄幻修真·超长连载·网文爽感）",
+    "taskType": "governance",
+    "chapterId": "",
+    "workMode": "system",
+    "context": "",
+    "summary": "完成《三百年后我回来了》立项：骨架+总设定+世界规则+5张人物卡+风格卡+六卷大纲+前五章规划"
+  },
+  "lastFailed": null
+}

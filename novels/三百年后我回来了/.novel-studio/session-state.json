@@ -2,16 +2,16 @@
   "currentSession": null,
   "projectRoot": "/workspace/novels/三百年后我回来了",
   "lastSuccessful": {
-    "id": "18ca5e15",
+    "id": "3a73dbe6",
     "status": "completed",
-    "startedAt": "2026-12-30T22:42:27.581351+00:00",
-    "updatedAt": "2026-12-30T22:43:46.515477+00:00",
-    "task": "写新书：立项《三百年后我回来了》（玄幻修真·超长连载·网文爽感）",
-    "taskType": "governance",
-    "chapterId": "",
+    "startedAt": "2026-12-30T22:45:38.082964+00:00",
+    "updatedAt": "2026-12-30T22:47:39.309946+00:00",
+    "task": "写 ch_0001《井底的剑》初稿",
+    "taskType": "write_chapter",
+    "chapterId": "ch_0001",
     "workMode": "system",
     "context": "",
-    "summary": "完成《三百年后我回来了》立项：骨架+总设定+世界规则+5张人物卡+风格卡+六卷大纲+前五章规划"
+    "summary": "完成 ch_0001《井底的剑》初稿 3085 字符，含 packet/摘要/对象状态/chapter-meta/伏笔回写"
   },
   "lastFailed": null
 }

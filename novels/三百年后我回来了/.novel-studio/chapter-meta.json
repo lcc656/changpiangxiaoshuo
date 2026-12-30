@@ -1,3 +1,36 @@
 {
-  "chapters": []
+  "chapters": [
+    {
+      "id": "ch_0001",
+      "title": "井底的剑",
+      "status": "draft",
+      "phase": "初稿",
+      "word_count": 2235,
+      "published_date": null,
+      "summary": "沈砚重生醒于杂役院，柴场上用丹房柴账救下被杖打的杂役小顺子，被动触发一次残息读物，夜里废井传出与后颈旧疤共鸣的剑鸣。",
+      "key_events": [
+        "确认重生与道基三裂",
+        "柴场杖打事件，小顺子获救",
+        "残息读物看到内门白衣金线袖口",
+        "老周起疑：你走路不像搬过石头的人",
+        "废井剑鸣，认出折雪出鞘之声"
+      ],
+      "hasPacket": true,
+      "hasSummary": true,
+      "cardsUpdated": true,
+      "timeAnchor": "天倾后三百零七年秋，单日辰时至三更",
+      "clipStats": {
+        "total": 0,
+        "active": 0,
+        "merged": 0,
+        "archived": 0,
+        "discarded": 0
+      },
+      "strand": {
+        "quest": 1,
+        "fire": 2,
+        "constellation": 1
+      }
+    }
+  ]
 }
